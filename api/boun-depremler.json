@@ -1,7 +1,943 @@
 {
-  "lastUpdate": "2026-11-28T12:02:43.980Z",
+  "lastUpdate": "2026-11-28T19:54:08.902Z",
   "source": "Boğaziçi",
   "data": [
+    {
+      "title": "TOPRAKTEPE-DOGANSEHIR (MALATYA)",
+      "type": "�lksel",
+      "date": "2026.11.28 22:03:02",
+      "lat": 38.0912,
+      "lng": 37.8097,
+      "md": "-.-",
+      "ml": "2.3",
+      "mw": "-.-",
+      "depth": "6.0",
+      "coordinates": [
+        37.8097,
+        38.0912
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.8097,
+            38.0912
+          ]
+        },
+        "properties": {
+          "mag": "2.3",
+          "place": "TOPRAKTEPE-DOGANSEHIR (MALATYA)",
+          "time": "2026.11.28 22:03:02"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "22:03:02",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MALATYA"
+    },
+    {
+      "title": "AGCASAR-AFSIN (KAHRAMANMARAS)",
+      "type": "�lksel",
+      "date": "2026.11.28 21:40:46",
+      "lat": 38.1968,
+      "lng": 36.7818,
+      "md": "-.-",
+      "ml": "1.7",
+      "mw": "-.-",
+      "depth": "11.3",
+      "coordinates": [
+        36.7818,
+        38.1968
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            36.7818,
+            38.1968
+          ]
+        },
+        "properties": {
+          "mag": "1.7",
+          "place": "AGCASAR-AFSIN (KAHRAMANMARAS)",
+          "time": "2026.11.28 21:40:46"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "21:40:46",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KAHRAMANMARAS"
+    },
+    {
+      "title": "GOKOVA KORFEZI (EGE DENIZI)",
+      "type": "�lksel",
+      "date": "2026.11.28 21:26:07",
+      "lat": 36.9472,
+      "lng": 27.547,
+      "md": "-.-",
+      "ml": "1.5",
+      "mw": "-.-",
+      "depth": "19.7",
+      "coordinates": [
+        27.547,
+        36.9472
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.547,
+            36.9472
+          ]
+        },
+        "properties": {
+          "mag": "1.5",
+          "place": "GOKOVA KORFEZI (EGE DENIZI)",
+          "time": "2026.11.28 21:26:07"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "21:26:07",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "EGE DENIZI"
+    },
+    {
+      "title": "BAGCAZ-GEYVE (SAKARYA)",
+      "type": "�lksel",
+      "date": "2026.11.28 21:10:42",
+      "lat": 40.5035,
+      "lng": 30.4198,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "8.4",
+      "coordinates": [
+        30.4198,
+        40.5035
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            30.4198,
+            40.5035
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "BAGCAZ-GEYVE (SAKARYA)",
+          "time": "2026.11.28 21:10:42"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "21:10:42",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "SAKARYA"
+    },
+    {
+      "title": "MALAZ-GORDES (MANISA)",
+      "type": "�lksel",
+      "date": "2026.11.28 21:03:00",
+      "lat": 39.0737,
+      "lng": 28.3192,
+      "md": "-.-",
+      "ml": "1.5",
+      "mw": "-.-",
+      "depth": "11.5",
+      "coordinates": [
+        28.3192,
+        39.0737
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.3192,
+            39.0737
+          ]
+        },
+        "properties": {
+          "mag": "1.5",
+          "place": "MALAZ-GORDES (MANISA)",
+          "time": "2026.11.28 21:03:00"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "21:03:00",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MANISA"
+    },
+    {
+      "title": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:49:04",
+      "lat": 40.7652,
+      "lng": 27.5497,
+      "md": "-.-",
+      "ml": "1.2",
+      "mw": "-.-",
+      "depth": "12.6",
+      "coordinates": [
+        27.5497,
+        40.7652
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.5497,
+            40.7652
+          ]
+        },
+        "properties": {
+          "mag": "1.2",
+          "place": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
+          "time": "2026.11.28 20:49:04"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:49:04",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MARMARA DENIZI"
+    },
+    {
+      "title": "BAGDAMLARI-MILAS (MUGLA)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:43:52",
+      "lat": 37.1405,
+      "lng": 27.8523,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "11.6",
+      "coordinates": [
+        27.8523,
+        37.1405
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.8523,
+            37.1405
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "BAGDAMLARI-MILAS (MUGLA)",
+          "time": "2026.11.28 20:43:52"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:43:52",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MUGLA"
+    },
+    {
+      "title": "YUNANISTAN",
+      "type": "�lksel",
+      "date": "2026.11.28 20:33:23",
+      "lat": 40.3602,
+      "lng": 23.3078,
+      "md": "-.-",
+      "ml": "2.0",
+      "mw": "-.-",
+      "depth": "11.8",
+      "coordinates": [
+        23.3078,
+        40.3602
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            23.3078,
+            40.3602
+          ]
+        },
+        "properties": {
+          "mag": "2.0",
+          "place": "YUNANISTAN",
+          "time": "2026.11.28 20:33:23"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:33:23",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "KERTIL-SINDIRGI (BALIKESIR)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:29:56",
+      "lat": 39.1963,
+      "lng": 28.0783,
+      "md": "-.-",
+      "ml": "1.5",
+      "mw": "-.-",
+      "depth": "10.4",
+      "coordinates": [
+        28.0783,
+        39.1963
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.0783,
+            39.1963
+          ]
+        },
+        "properties": {
+          "mag": "1.5",
+          "place": "KERTIL-SINDIRGI (BALIKESIR)",
+          "time": "2026.11.28 20:29:56"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:29:56",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "BALIKESIR"
+    },
+    {
+      "title": "EGE DENIZI",
+      "type": "�lksel",
+      "date": "2026.11.28 20:27:21",
+      "lat": 36.5935,
+      "lng": 25.477,
+      "md": "-.-",
+      "ml": "2.2",
+      "mw": "-.-",
+      "depth": "5.4",
+      "coordinates": [
+        25.477,
+        36.5935
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            25.477,
+            36.5935
+          ]
+        },
+        "properties": {
+          "mag": "2.2",
+          "place": "EGE DENIZI",
+          "time": "2026.11.28 20:27:21"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:27:21",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "KARACAAGAC-MILAS (MUGLA)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:23:27",
+      "lat": 37.157,
+      "lng": 27.8967,
+      "md": "-.-",
+      "ml": "1.3",
+      "mw": "-.-",
+      "depth": "10.1",
+      "coordinates": [
+        27.8967,
+        37.157
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.8967,
+            37.157
+          ]
+        },
+        "properties": {
+          "mag": "1.3",
+          "place": "KARACAAGAC-MILAS (MUGLA)",
+          "time": "2026.11.28 20:23:27"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:23:27",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MUGLA"
+    },
+    {
+      "title": "BEYDILI-(CORUM)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:07:34",
+      "lat": 40.624,
+      "lng": 34.9027,
+      "md": "-.-",
+      "ml": "2.0",
+      "mw": "-.-",
+      "depth": "9.7",
+      "coordinates": [
+        34.9027,
+        40.624
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            34.9027,
+            40.624
+          ]
+        },
+        "properties": {
+          "mag": "2.0",
+          "place": "BEYDILI-(CORUM)",
+          "time": "2026.11.28 20:07:34"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:07:34",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "CORUM"
+    },
+    {
+      "title": "BAGDAMLARI-MILAS (MUGLA)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:05:04",
+      "lat": 37.1392,
+      "lng": 27.8618,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "5.3",
+      "coordinates": [
+        27.8618,
+        37.1392
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.8618,
+            37.1392
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "BAGDAMLARI-MILAS (MUGLA)",
+          "time": "2026.11.28 20:05:04"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:05:04",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MUGLA"
+    },
+    {
+      "title": "GEDIK-GOLE (ARDAHAN)",
+      "type": "�lksel",
+      "date": "2026.11.28 20:01:39",
+      "lat": 40.708,
+      "lng": 42.6088,
+      "md": "-.-",
+      "ml": "2.6",
+      "mw": "-.-",
+      "depth": "2.8",
+      "coordinates": [
+        42.6088,
+        40.708
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            42.6088,
+            40.708
+          ]
+        },
+        "properties": {
+          "mag": "2.6",
+          "place": "GEDIK-GOLE (ARDAHAN)",
+          "time": "2026.11.28 20:01:39"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "20:01:39",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ARDAHAN"
+    },
+    {
+      "title": "SISAM ADASI (EGE DENIZI)",
+      "type": "�lksel",
+      "date": "2026.11.28 19:49:44",
+      "lat": 37.7432,
+      "lng": 26.8258,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "5.4",
+      "coordinates": [
+        26.8258,
+        37.7432
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.8258,
+            37.7432
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "SISAM ADASI (EGE DENIZI)",
+          "time": "2026.11.28 19:49:44"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "19:49:44",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "EGE DENIZI"
+    },
+    {
+      "title": "YOLCATI-ADILCEVAZ (BITLIS)",
+      "type": "�lksel",
+      "date": "2026.11.28 18:30:10",
+      "lat": 38.7432,
+      "lng": 42.8307,
+      "md": "-.-",
+      "ml": "1.7",
+      "mw": "-.-",
+      "depth": "13.2",
+      "coordinates": [
+        42.8307,
+        38.7432
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            42.8307,
+            38.7432
+          ]
+        },
+        "properties": {
+          "mag": "1.7",
+          "place": "YOLCATI-ADILCEVAZ (BITLIS)",
+          "time": "2026.11.28 18:30:10"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "18:30:10",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "BITLIS"
+    },
+    {
+      "title": "EGE DENIZI",
+      "type": "�lksel",
+      "date": "2026.11.28 18:11:43",
+      "lat": 36.7423,
+      "lng": 26.5073,
+      "md": "-.-",
+      "ml": "1.9",
+      "mw": "-.-",
+      "depth": "15.1",
+      "coordinates": [
+        26.5073,
+        36.7423
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.5073,
+            36.7423
+          ]
+        },
+        "properties": {
+          "mag": "1.9",
+          "place": "EGE DENIZI",
+          "time": "2026.11.28 18:11:43"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "18:11:43",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "BAGDAMLARI-MILAS (MUGLA)",
+      "type": "�lksel",
+      "date": "2026.11.28 18:10:48",
+      "lat": 37.1252,
+      "lng": 27.858,
+      "md": "-.-",
+      "ml": "1.5",
+      "mw": "-.-",
+      "depth": "11.3",
+      "coordinates": [
+        27.858,
+        37.1252
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.858,
+            37.1252
+          ]
+        },
+        "properties": {
+          "mag": "1.5",
+          "place": "BAGDAMLARI-MILAS (MUGLA)",
+          "time": "2026.11.28 18:10:48"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "18:10:48",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MUGLA"
+    },
+    {
+      "title": "EGE DENIZI",
+      "type": "�lksel",
+      "date": "2026.11.28 17:58:21",
+      "lat": 36.3017,
+      "lng": 27.668,
+      "md": "-.-",
+      "ml": "1.5",
+      "mw": "-.-",
+      "depth": "16.0",
+      "coordinates": [
+        27.668,
+        36.3017
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.668,
+            36.3017
+          ]
+        },
+        "properties": {
+          "mag": "1.5",
+          "place": "EGE DENIZI",
+          "time": "2026.11.28 17:58:21"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "17:58:21",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "KIZILGUR-SINDIRGI (BALIKESIR)",
+      "type": "�lksel",
+      "date": "2026.11.28 17:53:29",
+      "lat": 39.2548,
+      "lng": 28.0065,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "7.5",
+      "coordinates": [
+        28.0065,
+        39.2548
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.0065,
+            39.2548
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "KIZILGUR-SINDIRGI (BALIKESIR)",
+          "time": "2026.11.28 17:53:29"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "17:53:29",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "BALIKESIR"
+    },
+    {
+      "title": "TURKIYE-IRAN SINIR BOLGESI",
+      "type": "�lksel",
+      "date": "2026.11.28 17:28:13",
+      "lat": 38.7613,
+      "lng": 44.4778,
+      "md": "-.-",
+      "ml": "2.9",
+      "mw": "-.-",
+      "depth": "9.5",
+      "coordinates": [
+        44.4778,
+        38.7613
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            44.4778,
+            38.7613
+          ]
+        },
+        "properties": {
+          "mag": "2.9",
+          "place": "TURKIYE-IRAN SINIR BOLGESI",
+          "time": "2026.11.28 17:28:13"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "17:28:13",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "BAGDAMLARI-MILAS (MUGLA)",
+      "type": "�lksel",
+      "date": "2026.11.28 16:34:46",
+      "lat": 37.129,
+      "lng": 27.8848,
+      "md": "-.-",
+      "ml": "2.1",
+      "mw": "-.-",
+      "depth": "11.1",
+      "coordinates": [
+        27.8848,
+        37.129
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.8848,
+            37.129
+          ]
+        },
+        "properties": {
+          "mag": "2.1",
+          "place": "BAGDAMLARI-MILAS (MUGLA)",
+          "time": "2026.11.28 16:34:46"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "16:34:46",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MUGLA"
+    },
+    {
+      "title": "AKDENIZ",
+      "type": "�lksel",
+      "date": "2026.11.28 16:00:42",
+      "lat": 36.4828,
+      "lng": 28.7932,
+      "md": "-.-",
+      "ml": "2.3",
+      "mw": "-.-",
+      "depth": "8.5",
+      "coordinates": [
+        28.7932,
+        36.4828
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.7932,
+            36.4828
+          ]
+        },
+        "properties": {
+          "mag": "2.3",
+          "place": "AKDENIZ",
+          "time": "2026.11.28 16:00:42"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "16:00:42",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "SIGIRLIHACI-CUBUK (ANKARA)",
+      "type": "�lksel",
+      "date": "2026.11.28 15:38:03",
+      "lat": 40.1582,
+      "lng": 32.9652,
+      "md": "-.-",
+      "ml": "1.8",
+      "mw": "-.-",
+      "depth": "9.7",
+      "coordinates": [
+        32.9652,
+        40.1582
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            32.9652,
+            40.1582
+          ]
+        },
+        "properties": {
+          "mag": "1.8",
+          "place": "SIGIRLIHACI-CUBUK (ANKARA)",
+          "time": "2026.11.28 15:38:03"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "15:38:03",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ANKARA"
+    },
+    {
+      "title": "MEHMETBEYLI-SUNGURLU (CORUM)",
+      "type": "�lksel",
+      "date": "2026.11.28 15:24:48",
+      "lat": 40.1073,
+      "lng": 34.6607,
+      "md": "-.-",
+      "ml": "1.8",
+      "mw": "-.-",
+      "depth": "2.6",
+      "coordinates": [
+        34.6607,
+        40.1073
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            34.6607,
+            40.1073
+          ]
+        },
+        "properties": {
+          "mag": "1.8",
+          "place": "MEHMETBEYLI-SUNGURLU (CORUM)",
+          "time": "2026.11.28 15:24:48"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "15:24:48",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "CORUM"
+    },
+    {
+      "title": "YOLCATI-ADILCEVAZ (BITLIS)",
+      "type": "�lksel",
+      "date": "2026.11.28 15:23:03",
+      "lat": 38.7485,
+      "lng": 42.815,
+      "md": "-.-",
+      "ml": "2.2",
+      "mw": "-.-",
+      "depth": "17.3",
+      "coordinates": [
+        42.815,
+        38.7485
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            42.815,
+            38.7485
+          ]
+        },
+        "properties": {
+          "mag": "2.2",
+          "place": "YOLCATI-ADILCEVAZ (BITLIS)",
+          "time": "2026.11.28 15:23:03"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.11.28",
+      "date_hour": "15:23:03",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "BITLIS"
+    },
     {
       "title": "CALIS-ELBISTAN (KAHRAMANMARAS)",
       "type": "�lksel",
@@ -17065,942 +18001,6 @@
       "timestamp": false,
       "location_tz": "",
       "city": "MUGLA"
-    },
-    {
-      "title": "KANDILKOY-EKINOZU (KAHRAMANMARAS)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:14:06",
-      "lat": 38.07,
-      "lng": 37.0983,
-      "md": "-.-",
-      "ml": "1.5",
-      "mw": "-.-",
-      "depth": "5.4",
-      "coordinates": [
-        37.0983,
-        38.07
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            37.0983,
-            38.07
-          ]
-        },
-        "properties": {
-          "mag": "1.5",
-          "place": "KANDILKOY-EKINOZU (KAHRAMANMARAS)",
-          "time": "2026.11.25 07:14:06"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:14:06",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "KAHRAMANMARAS"
-    },
-    {
-      "title": "BAYIRKOY-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:14:04",
-      "lat": 37.1118,
-      "lng": 27.8693,
-      "md": "-.-",
-      "ml": "1.4",
-      "mw": "-.-",
-      "depth": "2.4",
-      "coordinates": [
-        27.8693,
-        37.1118
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8693,
-            37.1118
-          ]
-        },
-        "properties": {
-          "mag": "1.4",
-          "place": "BAYIRKOY-MILAS (MUGLA)",
-          "time": "2026.11.25 07:14:04"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:14:04",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:11:39",
-      "lat": 37.142,
-      "lng": 27.8645,
-      "md": "-.-",
-      "ml": "1.7",
-      "mw": "-.-",
-      "depth": "7.5",
-      "coordinates": [
-        27.8645,
-        37.142
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8645,
-            37.142
-          ]
-        },
-        "properties": {
-          "mag": "1.7",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 07:11:39"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:11:39",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:08:51",
-      "lat": 37.1612,
-      "lng": 27.8747,
-      "md": "-.-",
-      "ml": "1.5",
-      "mw": "-.-",
-      "depth": "11.9",
-      "coordinates": [
-        27.8747,
-        37.1612
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8747,
-            37.1612
-          ]
-        },
-        "properties": {
-          "mag": "1.5",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 07:08:51"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:08:51",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "SURUYOLU-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:04:55",
-      "lat": 38.7842,
-      "lng": 43.675,
-      "md": "-.-",
-      "ml": "2.5",
-      "mw": "-.-",
-      "depth": "6.5",
-      "coordinates": [
-        43.675,
-        38.7842
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.675,
-            38.7842
-          ]
-        },
-        "properties": {
-          "mag": "2.5",
-          "place": "SURUYOLU-MURADIYE (VAN)",
-          "time": "2026.11.25 07:04:55"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:04:55",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:00:51",
-      "lat": 40.7652,
-      "lng": 27.4818,
-      "md": "-.-",
-      "ml": "2.0",
-      "mw": "-.-",
-      "depth": "12.0",
-      "coordinates": [
-        27.4818,
-        40.7652
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.4818,
-            40.7652
-          ]
-        },
-        "properties": {
-          "mag": "2.0",
-          "place": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-          "time": "2026.11.25 07:00:51"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:00:51",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MARMARA DENIZI"
-    },
-    {
-      "title": "KARACAAGAC-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 07:00:12",
-      "lat": 37.1755,
-      "lng": 27.8808,
-      "md": "-.-",
-      "ml": "1.8",
-      "mw": "-.-",
-      "depth": "11.1",
-      "coordinates": [
-        27.8808,
-        37.1755
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8808,
-            37.1755
-          ]
-        },
-        "properties": {
-          "mag": "1.8",
-          "place": "KARACAAGAC-MILAS (MUGLA)",
-          "time": "2026.11.25 07:00:12"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "07:00:12",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:57:35",
-      "lat": 37.1397,
-      "lng": 27.8853,
-      "md": "-.-",
-      "ml": "1.4",
-      "mw": "-.-",
-      "depth": "7.1",
-      "coordinates": [
-        27.8853,
-        37.1397
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8853,
-            37.1397
-          ]
-        },
-        "properties": {
-          "mag": "1.4",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 06:57:35"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:57:35",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "KARACAAGAC-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:54:02",
-      "lat": 37.1528,
-      "lng": 27.8907,
-      "md": "-.-",
-      "ml": "1.5",
-      "mw": "-.-",
-      "depth": "2.1",
-      "coordinates": [
-        27.8907,
-        37.1528
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8907,
-            37.1528
-          ]
-        },
-        "properties": {
-          "mag": "1.5",
-          "place": "KARACAAGAC-MILAS (MUGLA)",
-          "time": "2026.11.25 06:54:02"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:54:02",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:51:26",
-      "lat": 40.7823,
-      "lng": 27.4933,
-      "md": "-.-",
-      "ml": "0.9",
-      "mw": "-.-",
-      "depth": "8.2",
-      "coordinates": [
-        27.4933,
-        40.7823
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.4933,
-            40.7823
-          ]
-        },
-        "properties": {
-          "mag": "0.9",
-          "place": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-          "time": "2026.11.25 06:51:26"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:51:26",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MARMARA DENIZI"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:47:50",
-      "lat": 37.143,
-      "lng": 27.882,
-      "md": "-.-",
-      "ml": "2.9",
-      "mw": "-.-",
-      "depth": "7.4",
-      "coordinates": [
-        27.882,
-        37.143
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.882,
-            37.143
-          ]
-        },
-        "properties": {
-          "mag": "2.9",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 06:47:50"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:47:50",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:44:39",
-      "lat": 37.149,
-      "lng": 27.868,
-      "md": "-.-",
-      "ml": "2.6",
-      "mw": "-.-",
-      "depth": "8.8",
-      "coordinates": [
-        27.868,
-        37.149
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.868,
-            37.149
-          ]
-        },
-        "properties": {
-          "mag": "2.6",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 06:44:39"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:44:39",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "DAGKARAAGAC-GERMENCIK (AYDIN)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:42:36",
-      "lat": 37.904,
-      "lng": 27.6047,
-      "md": "-.-",
-      "ml": "3.2",
-      "mw": "3.1",
-      "depth": "5.0",
-      "coordinates": [
-        27.6047,
-        37.904
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.6047,
-            37.904
-          ]
-        },
-        "properties": {
-          "mag": "3.2",
-          "place": "DAGKARAAGAC-GERMENCIK (AYDIN)",
-          "time": "2026.11.25 06:42:36"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:42:36",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "AYDIN"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:34:23",
-      "lat": 37.154,
-      "lng": 27.8647,
-      "md": "-.-",
-      "ml": "1.8",
-      "mw": "-.-",
-      "depth": "6.7",
-      "coordinates": [
-        27.8647,
-        37.154
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8647,
-            37.154
-          ]
-        },
-        "properties": {
-          "mag": "1.8",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 06:34:23"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:34:23",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:29:50",
-      "lat": 37.1517,
-      "lng": 27.847,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "5.5",
-      "coordinates": [
-        27.847,
-        37.1517
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.847,
-            37.1517
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 06:29:50"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:29:50",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "HACIKISLA-HENDEK (SAKARYA)",
-      "type": "�lksel",
-      "date": "2026.11.25 06:20:54",
-      "lat": 40.8687,
-      "lng": 30.6467,
-      "md": "-.-",
-      "ml": "3.1",
-      "mw": "2.9",
-      "depth": "16.6",
-      "coordinates": [
-        30.6467,
-        40.8687
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            30.6467,
-            40.8687
-          ]
-        },
-        "properties": {
-          "mag": "3.1",
-          "place": "HACIKISLA-HENDEK (SAKARYA)",
-          "time": "2026.11.25 06:20:54"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "06:20:54",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "SAKARYA"
-    },
-    {
-      "title": "ILGIN (KONYA)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:56:44",
-      "lat": 38.3032,
-      "lng": 31.9333,
-      "md": "-.-",
-      "ml": "1.4",
-      "mw": "-.-",
-      "depth": "5.0",
-      "coordinates": [
-        31.9333,
-        38.3032
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            31.9333,
-            38.3032
-          ]
-        },
-        "properties": {
-          "mag": "1.4",
-          "place": "ILGIN (KONYA)",
-          "time": "2026.11.25 05:56:44"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:56:44",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "KONYA"
-    },
-    {
-      "title": "ENIZCAKIRI-KOZAN (ADANA)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:50:33",
-      "lat": 37.547,
-      "lng": 35.5758,
-      "md": "-.-",
-      "ml": "1.5",
-      "mw": "-.-",
-      "depth": "8.4",
-      "coordinates": [
-        35.5758,
-        37.547
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            35.5758,
-            37.547
-          ]
-        },
-        "properties": {
-          "mag": "1.5",
-          "place": "ENIZCAKIRI-KOZAN (ADANA)",
-          "time": "2026.11.25 05:50:33"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:50:33",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ADANA"
-    },
-    {
-      "title": "KOZLU-(BOLU)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:38:05",
-      "lat": 40.8267,
-      "lng": 31.5723,
-      "md": "-.-",
-      "ml": "2.6",
-      "mw": "-.-",
-      "depth": "3.3",
-      "coordinates": [
-        31.5723,
-        40.8267
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            31.5723,
-            40.8267
-          ]
-        },
-        "properties": {
-          "mag": "2.6",
-          "place": "KOZLU-(BOLU)",
-          "time": "2026.11.25 05:38:05"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:38:05",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BOLU"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:37:55",
-      "lat": 37.1597,
-      "lng": 27.8785,
-      "md": "-.-",
-      "ml": "1.5",
-      "mw": "-.-",
-      "depth": "9.9",
-      "coordinates": [
-        27.8785,
-        37.1597
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8785,
-            37.1597
-          ]
-        },
-        "properties": {
-          "mag": "1.5",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 05:37:55"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:37:55",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "MIDILLI ADASI GUNEYI (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:35:13",
-      "lat": 38.9757,
-      "lng": 26.1373,
-      "md": "-.-",
-      "ml": "1.6",
-      "mw": "-.-",
-      "depth": "16.3",
-      "coordinates": [
-        26.1373,
-        38.9757
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            26.1373,
-            38.9757
-          ]
-        },
-        "properties": {
-          "mag": "1.6",
-          "place": "MIDILLI ADASI GUNEYI (EGE DENIZI)",
-          "time": "2026.11.25 05:35:13"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:35:13",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "BAYIRKOY-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:30:53",
-      "lat": 37.0963,
-      "lng": 27.8798,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "4.5",
-      "coordinates": [
-        27.8798,
-        37.0963
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8798,
-            37.0963
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "BAYIRKOY-MILAS (MUGLA)",
-          "time": "2026.11.25 05:30:53"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:30:53",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:30:25",
-      "lat": 37.1438,
-      "lng": 27.8607,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "14.8",
-      "coordinates": [
-        27.8607,
-        37.1438
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8607,
-            37.1438
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 05:30:25"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:30:25",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "BAGDAMLARI-MILAS (MUGLA)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:22:48",
-      "lat": 37.153,
-      "lng": 27.8862,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "9.0",
-      "coordinates": [
-        27.8862,
-        37.153
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.8862,
-            37.153
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "BAGDAMLARI-MILAS (MUGLA)",
-          "time": "2026.11.25 05:22:48"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:22:48",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MUGLA"
-    },
-    {
-      "title": "TAVAKLI ACIKLARI-CANAKKALE (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.11.25 05:14:54",
-      "lat": 39.6477,
-      "lng": 26.0037,
-      "md": "-.-",
-      "ml": "1.9",
-      "mw": "-.-",
-      "depth": "10.3",
-      "coordinates": [
-        26.0037,
-        39.6477
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            26.0037,
-            39.6477
-          ]
-        },
-        "properties": {
-          "mag": "1.9",
-          "place": "TAVAKLI ACIKLARI-CANAKKALE (EGE DENIZI)",
-          "time": "2026.11.25 05:14:54"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "05:14:54",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-      "type": "�lksel",
-      "date": "2026.11.25 04:59:35",
-      "lat": 40.8188,
-      "lng": 27.4977,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "8.6",
-      "coordinates": [
-        27.4977,
-        40.8188
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.4977,
-            40.8188
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-          "time": "2026.11.25 04:59:35"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.11.25",
-      "date_hour": "04:59:35",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MARMARA DENIZI"
     }
   ]
 }
