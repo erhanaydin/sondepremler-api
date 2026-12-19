@@ -1,7 +1,619 @@
 {
-  "lastUpdate": "2026-12-18T23:05:55.504Z",
+  "lastUpdate": "2026-12-19T01:59:46.792Z",
   "source": "Boğaziçi",
   "data": [
+    {
+      "title": "MALATYA",
+      "type": "�lksel",
+      "date": "2026.12.19 04:50:09",
+      "lat": 38.3242,
+      "lng": 38.2848,
+      "md": "-.-",
+      "ml": "1.0",
+      "mw": "-.-",
+      "depth": "7.4",
+      "coordinates": [
+        38.2848,
+        38.3242
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.2848,
+            38.3242
+          ]
+        },
+        "properties": {
+          "mag": "1.0",
+          "place": "MALATYA",
+          "time": "2026.12.19 04:50:09"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:50:09",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "KARAGOL-CELIKHAN (ADIYAMAN)",
+      "type": "�lksel",
+      "date": "2026.12.19 04:34:29",
+      "lat": 38.1098,
+      "lng": 38.4423,
+      "md": "-.-",
+      "ml": "0.8",
+      "mw": "-.-",
+      "depth": "13.1",
+      "coordinates": [
+        38.4423,
+        38.1098
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.4423,
+            38.1098
+          ]
+        },
+        "properties": {
+          "mag": "0.8",
+          "place": "KARAGOL-CELIKHAN (ADIYAMAN)",
+          "time": "2026.12.19 04:34:29"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:34:29",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ADIYAMAN"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.19 04:24:00",
+      "lat": 35.4547,
+      "lng": 26.595,
+      "md": "-.-",
+      "ml": "1.8",
+      "mw": "-.-",
+      "depth": "7.1",
+      "coordinates": [
+        26.595,
+        35.4547
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.595,
+            35.4547
+          ]
+        },
+        "properties": {
+          "mag": "1.8",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.19 04:24:00"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:24:00",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "AKTARLI-PUTURGE (MALATYA)",
+      "type": "�lksel",
+      "date": "2026.12.19 04:23:47",
+      "lat": 38.2658,
+      "lng": 38.8318,
+      "md": "-.-",
+      "ml": "1.9",
+      "mw": "-.-",
+      "depth": "15.4",
+      "coordinates": [
+        38.8318,
+        38.2658
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.8318,
+            38.2658
+          ]
+        },
+        "properties": {
+          "mag": "1.9",
+          "place": "AKTARLI-PUTURGE (MALATYA)",
+          "time": "2026.12.19 04:23:47"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:23:47",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MALATYA"
+    },
+    {
+      "title": "SOGUTALANI-KIRKAGAC (MANISA)",
+      "type": "�lksel",
+      "date": "2026.12.19 04:21:00",
+      "lat": 39.2248,
+      "lng": 27.8318,
+      "md": "-.-",
+      "ml": "1.4",
+      "mw": "-.-",
+      "depth": "12.5",
+      "coordinates": [
+        27.8318,
+        39.2248
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.8318,
+            39.2248
+          ]
+        },
+        "properties": {
+          "mag": "1.4",
+          "place": "SOGUTALANI-KIRKAGAC (MANISA)",
+          "time": "2026.12.19 04:21:00"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:21:00",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MANISA"
+    },
+    {
+      "title": "ALACALAR-KIRKAGAC (MANISA)",
+      "type": "�lksel",
+      "date": "2026.12.19 04:13:07",
+      "lat": 39.21,
+      "lng": 27.8402,
+      "md": "-.-",
+      "ml": "1.8",
+      "mw": "-.-",
+      "depth": "12.4",
+      "coordinates": [
+        27.8402,
+        39.21
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.8402,
+            39.21
+          ]
+        },
+        "properties": {
+          "mag": "1.8",
+          "place": "ALACALAR-KIRKAGAC (MANISA)",
+          "time": "2026.12.19 04:13:07"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:13:07",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MANISA"
+    },
+    {
+      "title": "GEBELER-KIRKAGAC (MANISA)",
+      "type": "�lksel",
+      "date": "2026.12.19 04:08:50",
+      "lat": 39.1722,
+      "lng": 27.811,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "15.1",
+      "coordinates": [
+        27.811,
+        39.1722
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.811,
+            39.1722
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "GEBELER-KIRKAGAC (MANISA)",
+          "time": "2026.12.19 04:08:50"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "04:08:50",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MANISA"
+    },
+    {
+      "title": "HIRKATEPE-BEYPAZARI (ANKARA)",
+      "type": "�lksel",
+      "date": "2026.12.19 03:43:28",
+      "lat": 40.171,
+      "lng": 31.763,
+      "md": "-.-",
+      "ml": "2.3",
+      "mw": "-.-",
+      "depth": "5.0",
+      "coordinates": [
+        31.763,
+        40.171
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            31.763,
+            40.171
+          ]
+        },
+        "properties": {
+          "mag": "2.3",
+          "place": "HIRKATEPE-BEYPAZARI (ANKARA)",
+          "time": "2026.12.19 03:43:28"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "03:43:28",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ANKARA"
+    },
+    {
+      "title": "AKDENIZ",
+      "type": "�lksel",
+      "date": "2026.12.19 03:39:55",
+      "lat": 34.4757,
+      "lng": 28.1495,
+      "md": "-.-",
+      "ml": "2.1",
+      "mw": "-.-",
+      "depth": "20.5",
+      "coordinates": [
+        28.1495,
+        34.4757
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.1495,
+            34.4757
+          ]
+        },
+        "properties": {
+          "mag": "2.1",
+          "place": "AKDENIZ",
+          "time": "2026.12.19 03:39:55"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "03:39:55",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "BOZOVA-KORKUTELI (ANTALYA)",
+      "type": "�lksel",
+      "date": "2026.12.19 03:28:57",
+      "lat": 37.1932,
+      "lng": 30.2622,
+      "md": "-.-",
+      "ml": "1.1",
+      "mw": "-.-",
+      "depth": "11.0",
+      "coordinates": [
+        30.2622,
+        37.1932
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            30.2622,
+            37.1932
+          ]
+        },
+        "properties": {
+          "mag": "1.1",
+          "place": "BOZOVA-KORKUTELI (ANTALYA)",
+          "time": "2026.12.19 03:28:57"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "03:28:57",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ANTALYA"
+    },
+    {
+      "title": "HACIHALILLER-(MANISA)",
+      "type": "�lksel",
+      "date": "2026.12.19 03:22:07",
+      "lat": 38.5897,
+      "lng": 27.5915,
+      "md": "-.-",
+      "ml": "1.4",
+      "mw": "-.-",
+      "depth": "13.4",
+      "coordinates": [
+        27.5915,
+        38.5897
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.5915,
+            38.5897
+          ]
+        },
+        "properties": {
+          "mag": "1.4",
+          "place": "HACIHALILLER-(MANISA)",
+          "time": "2026.12.19 03:22:07"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "03:22:07",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MANISA"
+    },
+    {
+      "title": "GULPINAR ACIKLARI-CANAKKALE (EGE DENIZI)",
+      "type": "�lksel",
+      "date": "2026.12.19 03:21:57",
+      "lat": 39.4545,
+      "lng": 25.8515,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "12.7",
+      "coordinates": [
+        25.8515,
+        39.4545
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            25.8515,
+            39.4545
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "GULPINAR ACIKLARI-CANAKKALE (EGE DENIZI)",
+          "time": "2026.12.19 03:21:57"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "03:21:57",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "EGE DENIZI"
+    },
+    {
+      "title": "IRIAGAC-YAZIHAN (MALATYA)",
+      "type": "�lksel",
+      "date": "2026.12.19 03:00:22",
+      "lat": 38.5563,
+      "lng": 37.9758,
+      "md": "-.-",
+      "ml": "1.1",
+      "mw": "-.-",
+      "depth": "15.6",
+      "coordinates": [
+        37.9758,
+        38.5563
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.9758,
+            38.5563
+          ]
+        },
+        "properties": {
+          "mag": "1.1",
+          "place": "IRIAGAC-YAZIHAN (MALATYA)",
+          "time": "2026.12.19 03:00:22"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "03:00:22",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MALATYA"
+    },
+    {
+      "title": "UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
+      "type": "�lksel",
+      "date": "2026.12.19 02:34:56",
+      "lat": 38.5762,
+      "lng": 31.4155,
+      "md": "-.-",
+      "ml": "1.3",
+      "mw": "-.-",
+      "depth": "16.8",
+      "coordinates": [
+        31.4155,
+        38.5762
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            31.4155,
+            38.5762
+          ]
+        },
+        "properties": {
+          "mag": "1.3",
+          "place": "UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
+          "time": "2026.12.19 02:34:56"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "02:34:56",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AFYONKARAHISAR"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.19 02:29:41",
+      "lat": 35.4282,
+      "lng": 26.6118,
+      "md": "-.-",
+      "ml": "2.6",
+      "mw": "-.-",
+      "depth": "5.3",
+      "coordinates": [
+        26.6118,
+        35.4282
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.6118,
+            35.4282
+          ]
+        },
+        "properties": {
+          "mag": "2.6",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.19 02:29:41"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "02:29:41",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "SEKKOY-MILAS (MUGLA)",
+      "type": "�lksel",
+      "date": "2026.12.19 02:09:08",
+      "lat": 37.1313,
+      "lng": 27.9018,
+      "md": "-.-",
+      "ml": "1.2",
+      "mw": "-.-",
+      "depth": "8.7",
+      "coordinates": [
+        27.9018,
+        37.1313
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.9018,
+            37.1313
+          ]
+        },
+        "properties": {
+          "mag": "1.2",
+          "place": "SEKKOY-MILAS (MUGLA)",
+          "time": "2026.12.19 02:09:08"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "02:09:08",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MUGLA"
+    },
+    {
+      "title": "DUTLUCA-GORDES (MANISA)",
+      "type": "�lksel",
+      "date": "2026.12.19 02:01:12",
+      "lat": 39.074,
+      "lng": 28.2577,
+      "md": "-.-",
+      "ml": "1.3",
+      "mw": "-.-",
+      "depth": "12.2",
+      "coordinates": [
+        28.2577,
+        39.074
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.2577,
+            39.074
+          ]
+        },
+        "properties": {
+          "mag": "1.3",
+          "place": "DUTLUCA-GORDES (MANISA)",
+          "time": "2026.12.19 02:01:12"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.19",
+      "date_hour": "02:01:12",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MANISA"
+    },
     {
       "title": "YAKACIK-FETHIYE (MUGLA)",
       "type": "�lksel",
@@ -17389,618 +18001,6 @@
       "timestamp": false,
       "location_tz": "",
       "city": ""
-    },
-    {
-      "title": "GIRIT ADASI ACIKLARI (AKDENIZ)",
-      "type": "�lksel",
-      "date": "2026.12.13 07:32:16",
-      "lat": 34.6055,
-      "lng": 24.4402,
-      "md": "-.-",
-      "ml": "2.5",
-      "mw": "-.-",
-      "depth": "15.6",
-      "coordinates": [
-        24.4402,
-        34.6055
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            24.4402,
-            34.6055
-          ]
-        },
-        "properties": {
-          "mag": "2.5",
-          "place": "GIRIT ADASI ACIKLARI (AKDENIZ)",
-          "time": "2026.12.13 07:32:16"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "07:32:16",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "AKDENIZ"
-    },
-    {
-      "title": "MIDILLI ADASI (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.13 07:09:29",
-      "lat": 39.2762,
-      "lng": 26.2613,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "17.1",
-      "coordinates": [
-        26.2613,
-        39.2762
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            26.2613,
-            39.2762
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "MIDILLI ADASI (EGE DENIZI)",
-          "time": "2026.12.13 07:09:29"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "07:09:29",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "AKDENIZ",
-      "type": "�lksel",
-      "date": "2026.12.13 07:00:41",
-      "lat": 36.0607,
-      "lng": 28.0908,
-      "md": "-.-",
-      "ml": "2.1",
-      "mw": "-.-",
-      "depth": "5.0",
-      "coordinates": [
-        28.0908,
-        36.0607
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.0908,
-            36.0607
-          ]
-        },
-        "properties": {
-          "mag": "2.1",
-          "place": "AKDENIZ",
-          "time": "2026.12.13 07:00:41"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "07:00:41",
-      "timestamp": false,
-      "location_tz": "",
-      "city": ""
-    },
-    {
-      "title": "INCECIK-ELBISTAN (KAHRAMANMARAS)",
-      "type": "�lksel",
-      "date": "2026.12.13 06:24:42",
-      "lat": 38.371,
-      "lng": 37.3735,
-      "md": "-.-",
-      "ml": "1.6",
-      "mw": "-.-",
-      "depth": "5.7",
-      "coordinates": [
-        37.3735,
-        38.371
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            37.3735,
-            38.371
-          ]
-        },
-        "properties": {
-          "mag": "1.6",
-          "place": "INCECIK-ELBISTAN (KAHRAMANMARAS)",
-          "time": "2026.12.13 06:24:42"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "06:24:42",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "KAHRAMANMARAS"
-    },
-    {
-      "title": "KOSELER-OVACIK (TUNCELI)",
-      "type": "�lksel",
-      "date": "2026.12.13 05:48:19",
-      "lat": 39.4153,
-      "lng": 39.118,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "2.1",
-      "coordinates": [
-        39.118,
-        39.4153
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            39.118,
-            39.4153
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "KOSELER-OVACIK (TUNCELI)",
-          "time": "2026.12.13 05:48:19"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "05:48:19",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "TUNCELI"
-    },
-    {
-      "title": "AKDENIZ",
-      "type": "�lksel",
-      "date": "2026.12.13 05:38:08",
-      "lat": 35.6622,
-      "lng": 27.6522,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "9.7",
-      "coordinates": [
-        27.6522,
-        35.6622
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.6522,
-            35.6622
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "AKDENIZ",
-          "time": "2026.12.13 05:38:08"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "05:38:08",
-      "timestamp": false,
-      "location_tz": "",
-      "city": ""
-    },
-    {
-      "title": "YENICE-GELENDOST (ISPARTA)",
-      "type": "�lksel",
-      "date": "2026.12.13 05:22:27",
-      "lat": 38.153,
-      "lng": 30.9397,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "5.9",
-      "coordinates": [
-        30.9397,
-        38.153
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            30.9397,
-            38.153
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "YENICE-GELENDOST (ISPARTA)",
-          "time": "2026.12.13 05:22:27"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "05:22:27",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ISPARTA"
-    },
-    {
-      "title": "IZMIR KORFEZI (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.13 05:18:38",
-      "lat": 38.5953,
-      "lng": 26.7732,
-      "md": "-.-",
-      "ml": "1.9",
-      "mw": "-.-",
-      "depth": "7.5",
-      "coordinates": [
-        26.7732,
-        38.5953
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            26.7732,
-            38.5953
-          ]
-        },
-        "properties": {
-          "mag": "1.9",
-          "place": "IZMIR KORFEZI (EGE DENIZI)",
-          "time": "2026.12.13 05:18:38"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "05:18:38",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "MARMARAEREGLISI ACIK.-TEKIRDAG (MARMARA DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.13 05:04:03",
-      "lat": 40.8822,
-      "lng": 27.9465,
-      "md": "-.-",
-      "ml": "0.9",
-      "mw": "-.-",
-      "depth": "10.9",
-      "coordinates": [
-        27.9465,
-        40.8822
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.9465,
-            40.8822
-          ]
-        },
-        "properties": {
-          "mag": "0.9",
-          "place": "MARMARAEREGLISI ACIK.-TEKIRDAG (MARMARA DENIZI)",
-          "time": "2026.12.13 05:04:03"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "05:04:03",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MARMARA DENIZI"
-    },
-    {
-      "title": "YAYLACIK-(HATAY)",
-      "type": "�lksel",
-      "date": "2026.12.13 04:36:12",
-      "lat": 36.246,
-      "lng": 36.0483,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "10.4",
-      "coordinates": [
-        36.0483,
-        36.246
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            36.0483,
-            36.246
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "YAYLACIK-(HATAY)",
-          "time": "2026.12.13 04:36:12"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "04:36:12",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "HATAY"
-    },
-    {
-      "title": "SALKONAK-YESILYURT (MALATYA)",
-      "type": "�lksel",
-      "date": "2026.12.13 04:13:26",
-      "lat": 38.1175,
-      "lng": 38.3802,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "8.5",
-      "coordinates": [
-        38.3802,
-        38.1175
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            38.3802,
-            38.1175
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "SALKONAK-YESILYURT (MALATYA)",
-          "time": "2026.12.13 04:13:26"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "04:13:26",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MALATYA"
-    },
-    {
-      "title": "GOKOVA KORFEZI (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.13 04:05:22",
-      "lat": 36.9685,
-      "lng": 28.1078,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "11.3",
-      "coordinates": [
-        28.1078,
-        36.9685
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.1078,
-            36.9685
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "GOKOVA KORFEZI (EGE DENIZI)",
-          "time": "2026.12.13 04:05:22"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "04:05:22",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "KARACAKAS-SOMA (MANISA)",
-      "type": "�lksel",
-      "date": "2026.12.13 04:03:57",
-      "lat": 39.208,
-      "lng": 27.7902,
-      "md": "-.-",
-      "ml": "1.9",
-      "mw": "-.-",
-      "depth": "5.5",
-      "coordinates": [
-        27.7902,
-        39.208
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.7902,
-            39.208
-          ]
-        },
-        "properties": {
-          "mag": "1.9",
-          "place": "KARACAKAS-SOMA (MANISA)",
-          "time": "2026.12.13 04:03:57"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "04:03:57",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MANISA"
-    },
-    {
-      "title": "HAMIDIYE-BIGADIC (BALIKESIR)",
-      "type": "�lksel",
-      "date": "2026.12.13 03:51:17",
-      "lat": 39.387,
-      "lng": 28.0003,
-      "md": "-.-",
-      "ml": "2.0",
-      "mw": "-.-",
-      "depth": "5.0",
-      "coordinates": [
-        28.0003,
-        39.387
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.0003,
-            39.387
-          ]
-        },
-        "properties": {
-          "mag": "2.0",
-          "place": "HAMIDIYE-BIGADIC (BALIKESIR)",
-          "time": "2026.12.13 03:51:17"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "03:51:17",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BALIKESIR"
-    },
-    {
-      "title": "YEMISLI-SIMAV (KUTAHYA)",
-      "type": "�lksel",
-      "date": "2026.12.13 03:37:11",
-      "lat": 39.236,
-      "lng": 28.955,
-      "md": "-.-",
-      "ml": "0.9",
-      "mw": "-.-",
-      "depth": "11.3",
-      "coordinates": [
-        28.955,
-        39.236
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.955,
-            39.236
-          ]
-        },
-        "properties": {
-          "mag": "0.9",
-          "place": "YEMISLI-SIMAV (KUTAHYA)",
-          "time": "2026.12.13 03:37:11"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "03:37:11",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "KUTAHYA"
-    },
-    {
-      "title": "CAYUSTU-BIGADIC (BALIKESIR)",
-      "type": "�lksel",
-      "date": "2026.12.13 03:29:56",
-      "lat": 39.3795,
-      "lng": 27.9667,
-      "md": "-.-",
-      "ml": "2.4",
-      "mw": "-.-",
-      "depth": "5.5",
-      "coordinates": [
-        27.9667,
-        39.3795
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.9667,
-            39.3795
-          ]
-        },
-        "properties": {
-          "mag": "2.4",
-          "place": "CAYUSTU-BIGADIC (BALIKESIR)",
-          "time": "2026.12.13 03:29:56"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "03:29:56",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BALIKESIR"
-    },
-    {
-      "title": "ESKIHAMAL-GURUN (SIVAS)",
-      "type": "�lksel",
-      "date": "2026.12.13 03:15:45",
-      "lat": 38.8537,
-      "lng": 37.47,
-      "md": "-.-",
-      "ml": "3.6",
-      "mw": "-.-",
-      "depth": "5.0",
-      "coordinates": [
-        37.47,
-        38.8537
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            37.47,
-            38.8537
-          ]
-        },
-        "properties": {
-          "mag": "3.6",
-          "place": "ESKIHAMAL-GURUN (SIVAS)",
-          "time": "2026.12.13 03:15:45"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.13",
-      "date_hour": "03:15:45",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "SIVAS"
     }
   ]
 }
