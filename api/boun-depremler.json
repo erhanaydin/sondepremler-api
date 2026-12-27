@@ -1,7 +1,1231 @@
 {
-  "lastUpdate": "2026-12-27T04:04:52.310Z",
+  "lastUpdate": "2026-12-27T11:03:56.595Z",
   "source": "Boğaziçi",
   "data": [
+    {
+      "title": "ALKASNAK-MURADIYE (VAN)",
+      "type": "�lksel",
+      "date": "2026.12.27 13:21:01",
+      "lat": 39.0008,
+      "lng": 43.6747,
+      "md": "-.-",
+      "ml": "2.5",
+      "mw": "-.-",
+      "depth": "5.0",
+      "coordinates": [
+        43.6747,
+        39.0008
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            43.6747,
+            39.0008
+          ]
+        },
+        "properties": {
+          "mag": "2.5",
+          "place": "ALKASNAK-MURADIYE (VAN)",
+          "time": "2026.12.27 13:21:01"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "13:21:01",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "VAN"
+    },
+    {
+      "title": "DIKICI-DINAR (AFYONKARAHISAR)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:57:35",
+      "lat": 38.0355,
+      "lng": 30.164,
+      "md": "-.-",
+      "ml": "1.4",
+      "mw": "-.-",
+      "depth": "7.2",
+      "coordinates": [
+        30.164,
+        38.0355
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            30.164,
+            38.0355
+          ]
+        },
+        "properties": {
+          "mag": "1.4",
+          "place": "DIKICI-DINAR (AFYONKARAHISAR)",
+          "time": "2026.12.27 12:57:35"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:57:35",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AFYONKARAHISAR"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:51:22",
+      "lat": 35.4183,
+      "lng": 26.6288,
+      "md": "-.-",
+      "ml": "2.8",
+      "mw": "-.-",
+      "depth": "6.3",
+      "coordinates": [
+        26.6288,
+        35.4183
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.6288,
+            35.4183
+          ]
+        },
+        "properties": {
+          "mag": "2.8",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 12:51:22"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:51:22",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:35:13",
+      "lat": 40.741,
+      "lng": 27.4075,
+      "md": "-.-",
+      "ml": "1.4",
+      "mw": "-.-",
+      "depth": "11.1",
+      "coordinates": [
+        27.4075,
+        40.741
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            27.4075,
+            40.741
+          ]
+        },
+        "properties": {
+          "mag": "1.4",
+          "place": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
+          "time": "2026.12.27 12:35:13"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:35:13",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "MARMARA DENIZI"
+    },
+    {
+      "title": "ORHANLI-SEFERIHISAR (IZMIR)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:15:27",
+      "lat": 38.136,
+      "lng": 26.9653,
+      "md": "-.-",
+      "ml": "1.8",
+      "mw": "-.-",
+      "depth": "5.3",
+      "coordinates": [
+        26.9653,
+        38.136
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.9653,
+            38.136
+          ]
+        },
+        "properties": {
+          "mag": "1.8",
+          "place": "ORHANLI-SEFERIHISAR (IZMIR)",
+          "time": "2026.12.27 12:15:27"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:15:27",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "IZMIR"
+    },
+    {
+      "title": "EGE DENIZI",
+      "type": "�lksel",
+      "date": "2026.12.27 12:14:46",
+      "lat": 39.524,
+      "lng": 24.9833,
+      "md": "-.-",
+      "ml": "1.9",
+      "mw": "-.-",
+      "depth": "26.7",
+      "coordinates": [
+        24.9833,
+        39.524
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            24.9833,
+            39.524
+          ]
+        },
+        "properties": {
+          "mag": "1.9",
+          "place": "EGE DENIZI",
+          "time": "2026.12.27 12:14:46"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:14:46",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
+    },
+    {
+      "title": "KAYALI-KARAPINAR (KONYA)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:12:05",
+      "lat": 37.8912,
+      "lng": 33.6388,
+      "md": "-.-",
+      "ml": "3.3",
+      "mw": "-.-",
+      "depth": "12.6",
+      "coordinates": [
+        33.6388,
+        37.8912
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.6388,
+            37.8912
+          ]
+        },
+        "properties": {
+          "mag": "3.3",
+          "place": "KAYALI-KARAPINAR (KONYA)",
+          "time": "2026.12.27 12:12:05"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:12:05",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KONYA"
+    },
+    {
+      "title": "DEVETAS-MURADIYE (VAN)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:04:28",
+      "lat": 39.1208,
+      "lng": 43.757,
+      "md": "-.-",
+      "ml": "1.5",
+      "mw": "-.-",
+      "depth": "23.2",
+      "coordinates": [
+        43.757,
+        39.1208
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            43.757,
+            39.1208
+          ]
+        },
+        "properties": {
+          "mag": "1.5",
+          "place": "DEVETAS-MURADIYE (VAN)",
+          "time": "2026.12.27 12:04:28"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:04:28",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "VAN"
+    },
+    {
+      "title": "KAYALI-KARAPINAR (KONYA)",
+      "type": "�lksel",
+      "date": "2026.12.27 12:01:31",
+      "lat": 37.8732,
+      "lng": 33.6663,
+      "md": "-.-",
+      "ml": "2.1",
+      "mw": "-.-",
+      "depth": "8.6",
+      "coordinates": [
+        33.6663,
+        37.8732
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.6663,
+            37.8732
+          ]
+        },
+        "properties": {
+          "mag": "2.1",
+          "place": "KAYALI-KARAPINAR (KONYA)",
+          "time": "2026.12.27 12:01:31"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "12:01:31",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KONYA"
+    },
+    {
+      "title": "KAYALI-KARAPINAR (KONYA)",
+      "type": "�lksel",
+      "date": "2026.12.27 11:54:31",
+      "lat": 37.8882,
+      "lng": 33.6397,
+      "md": "-.-",
+      "ml": "2.3",
+      "mw": "-.-",
+      "depth": "7.1",
+      "coordinates": [
+        33.6397,
+        37.8882
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.6397,
+            37.8882
+          ]
+        },
+        "properties": {
+          "mag": "2.3",
+          "place": "KAYALI-KARAPINAR (KONYA)",
+          "time": "2026.12.27 11:54:31"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "11:54:31",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KONYA"
+    },
+    {
+      "title": "KAYALI-KARAPINAR (KONYA)",
+      "type": "�lksel",
+      "date": "2026.12.27 11:15:06",
+      "lat": 37.8915,
+      "lng": 33.6267,
+      "md": "-.-",
+      "ml": "2.1",
+      "mw": "-.-",
+      "depth": "13.2",
+      "coordinates": [
+        33.6267,
+        37.8915
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.6267,
+            37.8915
+          ]
+        },
+        "properties": {
+          "mag": "2.1",
+          "place": "KAYALI-KARAPINAR (KONYA)",
+          "time": "2026.12.27 11:15:06"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "11:15:06",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KONYA"
+    },
+    {
+      "title": "KAYALI-KARAPINAR (KONYA)",
+      "type": "�lksel",
+      "date": "2026.12.27 11:10:56",
+      "lat": 37.8775,
+      "lng": 33.6128,
+      "md": "-.-",
+      "ml": "1.7",
+      "mw": "-.-",
+      "depth": "10.4",
+      "coordinates": [
+        33.6128,
+        37.8775
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.6128,
+            37.8775
+          ]
+        },
+        "properties": {
+          "mag": "1.7",
+          "place": "KAYALI-KARAPINAR (KONYA)",
+          "time": "2026.12.27 11:10:56"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "11:10:56",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KONYA"
+    },
+    {
+      "title": "KARAPINAR-CAL (DENIZLI)",
+      "type": "�lksel",
+      "date": "2026.12.27 10:59:24",
+      "lat": 37.8675,
+      "lng": 29.3722,
+      "md": "-.-",
+      "ml": "1.4",
+      "mw": "-.-",
+      "depth": "23.3",
+      "coordinates": [
+        29.3722,
+        37.8675
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.3722,
+            37.8675
+          ]
+        },
+        "properties": {
+          "mag": "1.4",
+          "place": "KARAPINAR-CAL (DENIZLI)",
+          "time": "2026.12.27 10:59:24"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "10:59:24",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "DENIZLI"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 10:55:06",
+      "lat": 35.4883,
+      "lng": 26.593,
+      "md": "-.-",
+      "ml": "2.4",
+      "mw": "-.-",
+      "depth": "5.8",
+      "coordinates": [
+        26.593,
+        35.4883
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.593,
+            35.4883
+          ]
+        },
+        "properties": {
+          "mag": "2.4",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 10:55:06"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "10:55:06",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "ALTINOBA-GOKSUN (KAHRAMANMARAS)",
+      "type": "�lksel",
+      "date": "2026.12.27 10:30:41",
+      "lat": 38.2415,
+      "lng": 36.3642,
+      "md": "-.-",
+      "ml": "1.9",
+      "mw": "-.-",
+      "depth": "5.3",
+      "coordinates": [
+        36.3642,
+        38.2415
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            36.3642,
+            38.2415
+          ]
+        },
+        "properties": {
+          "mag": "1.9",
+          "place": "ALTINOBA-GOKSUN (KAHRAMANMARAS)",
+          "time": "2026.12.27 10:30:41"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "10:30:41",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KAHRAMANMARAS"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 10:00:09",
+      "lat": 35.4953,
+      "lng": 26.5752,
+      "md": "-.-",
+      "ml": "3.5",
+      "mw": "-.-",
+      "depth": "4.5",
+      "coordinates": [
+        26.5752,
+        35.4953
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.5752,
+            35.4953
+          ]
+        },
+        "properties": {
+          "mag": "3.5",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 10:00:09"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "10:00:09",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "YESILOVA-GOLBASI (ADIYAMAN)",
+      "type": "�lksel",
+      "date": "2026.12.27 09:51:39",
+      "lat": 37.7242,
+      "lng": 37.4835,
+      "md": "-.-",
+      "ml": "2.2",
+      "mw": "-.-",
+      "depth": "3.6",
+      "coordinates": [
+        37.4835,
+        37.7242
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            37.4835,
+            37.7242
+          ]
+        },
+        "properties": {
+          "mag": "2.2",
+          "place": "YESILOVA-GOLBASI (ADIYAMAN)",
+          "time": "2026.12.27 09:51:39"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "09:51:39",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ADIYAMAN"
+    },
+    {
+      "title": "DAGDELEN-DOGUBAYAZIT (AGRI)",
+      "type": "�lksel",
+      "date": "2026.12.27 09:46:03",
+      "lat": 39.4262,
+      "lng": 44.1658,
+      "md": "-.-",
+      "ml": "1.6",
+      "mw": "-.-",
+      "depth": "17.4",
+      "coordinates": [
+        44.1658,
+        39.4262
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            44.1658,
+            39.4262
+          ]
+        },
+        "properties": {
+          "mag": "1.6",
+          "place": "DAGDELEN-DOGUBAYAZIT (AGRI)",
+          "time": "2026.12.27 09:46:03"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "09:46:03",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AGRI"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 09:19:55",
+      "lat": 35.524,
+      "lng": 24.73,
+      "md": "-.-",
+      "ml": "2.2",
+      "mw": "-.-",
+      "depth": "5.0",
+      "coordinates": [
+        24.73,
+        35.524
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            24.73,
+            35.524
+          ]
+        },
+        "properties": {
+          "mag": "2.2",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 09:19:55"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "09:19:55",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "KILCIK-BOZOVA (SANLIURFA)",
+      "type": "�lksel",
+      "date": "2026.12.27 09:01:02",
+      "lat": 37.266,
+      "lng": 38.51,
+      "md": "-.-",
+      "ml": "2.8",
+      "mw": "-.-",
+      "depth": "8.9",
+      "coordinates": [
+        38.51,
+        37.266
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.51,
+            37.266
+          ]
+        },
+        "properties": {
+          "mag": "2.8",
+          "place": "KILCIK-BOZOVA (SANLIURFA)",
+          "time": "2026.12.27 09:01:02"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "09:01:02",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "SANLIURFA"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:57:25",
+      "lat": 35.3948,
+      "lng": 26.6375,
+      "md": "-.-",
+      "ml": "2.9",
+      "mw": "-.-",
+      "depth": "5.0",
+      "coordinates": [
+        26.6375,
+        35.3948
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.6375,
+            35.3948
+          ]
+        },
+        "properties": {
+          "mag": "2.9",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 08:57:25"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:57:25",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "DAMBUYUK-(ELAZIG)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:53:37",
+      "lat": 38.8575,
+      "lng": 39.0262,
+      "md": "-.-",
+      "ml": "1.7",
+      "mw": "-.-",
+      "depth": "5.4",
+      "coordinates": [
+        39.0262,
+        38.8575
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            39.0262,
+            38.8575
+          ]
+        },
+        "properties": {
+          "mag": "1.7",
+          "place": "DAMBUYUK-(ELAZIG)",
+          "time": "2026.12.27 08:53:37"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:53:37",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ELAZIG"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:44:41",
+      "lat": 35.3525,
+      "lng": 26.6575,
+      "md": "-.-",
+      "ml": "2.1",
+      "mw": "-.-",
+      "depth": "5.0",
+      "coordinates": [
+        26.6575,
+        35.3525
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.6575,
+            35.3525
+          ]
+        },
+        "properties": {
+          "mag": "2.1",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 08:44:41"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:44:41",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "YALINDUZ-MURADIYE (VAN)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:41:30",
+      "lat": 38.9458,
+      "lng": 43.7125,
+      "md": "-.-",
+      "ml": "2.6",
+      "mw": "-.-",
+      "depth": "5.0",
+      "coordinates": [
+        43.7125,
+        38.9458
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            43.7125,
+            38.9458
+          ]
+        },
+        "properties": {
+          "mag": "2.6",
+          "place": "YALINDUZ-MURADIYE (VAN)",
+          "time": "2026.12.27 08:41:30"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:41:30",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "VAN"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:38:38",
+      "lat": 35.3863,
+      "lng": 26.6365,
+      "md": "-.-",
+      "ml": "2.6",
+      "mw": "-.-",
+      "depth": "2.5",
+      "coordinates": [
+        26.6365,
+        35.3863
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.6365,
+            35.3863
+          ]
+        },
+        "properties": {
+          "mag": "2.6",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 08:38:38"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:38:38",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "AKIN-SEREFLIKOCHISAR (ANKARA)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:21:59",
+      "lat": 39.1002,
+      "lng": 33.2713,
+      "md": "-.-",
+      "ml": "1.2",
+      "mw": "-.-",
+      "depth": "17.4",
+      "coordinates": [
+        33.2713,
+        39.1002
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.2713,
+            39.1002
+          ]
+        },
+        "properties": {
+          "mag": "1.2",
+          "place": "AKIN-SEREFLIKOCHISAR (ANKARA)",
+          "time": "2026.12.27 08:21:59"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:21:59",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ANKARA"
+    },
+    {
+      "title": "AKIN-SEREFLIKOCHISAR (ANKARA)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:17:20",
+      "lat": 39.1108,
+      "lng": 33.2867,
+      "md": "-.-",
+      "ml": "1.7",
+      "mw": "-.-",
+      "depth": "7.6",
+      "coordinates": [
+        33.2867,
+        39.1108
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            33.2867,
+            39.1108
+          ]
+        },
+        "properties": {
+          "mag": "1.7",
+          "place": "AKIN-SEREFLIKOCHISAR (ANKARA)",
+          "time": "2026.12.27 08:17:20"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:17:20",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ANKARA"
+    },
+    {
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "type": "�lksel",
+      "date": "2026.12.27 08:16:28",
+      "lat": 35.4423,
+      "lng": 26.5978,
+      "md": "-.-",
+      "ml": "3.1",
+      "mw": "-.-",
+      "depth": "7.8",
+      "coordinates": [
+        26.5978,
+        35.4423
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            26.5978,
+            35.4423
+          ]
+        },
+        "properties": {
+          "mag": "3.1",
+          "place": "GIRIT ADASI (AKDENIZ)",
+          "time": "2026.12.27 08:16:28"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "08:16:28",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AKDENIZ"
+    },
+    {
+      "title": "ULUPINAR-YAHYALI (KAYSERI)",
+      "type": "�lksel",
+      "date": "2026.12.27 07:27:03",
+      "lat": 37.7582,
+      "lng": 35.3057,
+      "md": "-.-",
+      "ml": "1.0",
+      "mw": "-.-",
+      "depth": "16.8",
+      "coordinates": [
+        35.3057,
+        37.7582
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            35.3057,
+            37.7582
+          ]
+        },
+        "properties": {
+          "mag": "1.0",
+          "place": "ULUPINAR-YAHYALI (KAYSERI)",
+          "time": "2026.12.27 07:27:03"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "07:27:03",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "KAYSERI"
+    },
+    {
+      "title": "AKDAG-GELENDOST (ISPARTA)",
+      "type": "�lksel",
+      "date": "2026.12.27 07:26:44",
+      "lat": 38.1933,
+      "lng": 30.8748,
+      "md": "-.-",
+      "ml": "1.3",
+      "mw": "-.-",
+      "depth": "13.2",
+      "coordinates": [
+        30.8748,
+        38.1933
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            30.8748,
+            38.1933
+          ]
+        },
+        "properties": {
+          "mag": "1.3",
+          "place": "AKDAG-GELENDOST (ISPARTA)",
+          "time": "2026.12.27 07:26:44"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "07:26:44",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ISPARTA"
+    },
+    {
+      "title": "SARIKAVAK-DAZKIRI (AFYONKARAHISAR)",
+      "type": "�lksel",
+      "date": "2026.12.27 07:16:14",
+      "lat": 37.8468,
+      "lng": 29.8185,
+      "md": "-.-",
+      "ml": "1.3",
+      "mw": "-.-",
+      "depth": "4.9",
+      "coordinates": [
+        29.8185,
+        37.8468
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.8185,
+            37.8468
+          ]
+        },
+        "properties": {
+          "mag": "1.3",
+          "place": "SARIKAVAK-DAZKIRI (AFYONKARAHISAR)",
+          "time": "2026.12.27 07:16:14"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "07:16:14",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "AFYONKARAHISAR"
+    },
+    {
+      "title": "UZUNKOY-(ADIYAMAN)",
+      "type": "�lksel",
+      "date": "2026.12.27 07:11:15",
+      "lat": 37.9167,
+      "lng": 38.0528,
+      "md": "-.-",
+      "ml": "1.0",
+      "mw": "-.-",
+      "depth": "20.7",
+      "coordinates": [
+        38.0528,
+        37.9167
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            38.0528,
+            37.9167
+          ]
+        },
+        "properties": {
+          "mag": "1.0",
+          "place": "UZUNKOY-(ADIYAMAN)",
+          "time": "2026.12.27 07:11:15"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "07:11:15",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "ADIYAMAN"
+    },
+    {
+      "title": "YAYLACIK-SINDIRGI (BALIKESIR)",
+      "type": "�lksel",
+      "date": "2026.12.27 07:00:53",
+      "lat": 39.209,
+      "lng": 28.197,
+      "md": "-.-",
+      "ml": "1.3",
+      "mw": "-.-",
+      "depth": "13.4",
+      "coordinates": [
+        28.197,
+        39.209
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.197,
+            39.209
+          ]
+        },
+        "properties": {
+          "mag": "1.3",
+          "place": "YAYLACIK-SINDIRGI (BALIKESIR)",
+          "time": "2026.12.27 07:00:53"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "07:00:53",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "BALIKESIR"
+    },
+    {
+      "title": "GUBLUCE-ZILE (TOKAT)",
+      "type": "�lksel",
+      "date": "2026.12.27 06:58:57",
+      "lat": 40.14,
+      "lng": 35.6652,
+      "md": "-.-",
+      "ml": "1.4",
+      "mw": "-.-",
+      "depth": "2.5",
+      "coordinates": [
+        35.6652,
+        40.14
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            35.6652,
+            40.14
+          ]
+        },
+        "properties": {
+          "mag": "1.4",
+          "place": "GUBLUCE-ZILE (TOKAT)",
+          "time": "2026.12.27 06:58:57"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "06:58:57",
+      "timestamp": false,
+      "location_tz": "",
+      "city": "TOKAT"
+    },
     {
       "title": "ERKENEK-DOGANSEHIR (MALATYA)",
       "type": "�lksel",
@@ -37,6 +1261,42 @@
       "timestamp": false,
       "location_tz": "",
       "city": "MALATYA"
+    },
+    {
+      "title": "TURKIYE-IRAN SINIR BOLGESI",
+      "type": "�lksel",
+      "date": "2026.12.27 06:02:35",
+      "lat": 38.6287,
+      "lng": 44.5462,
+      "md": "-.-",
+      "ml": "1.8",
+      "mw": "-.-",
+      "depth": "8.8",
+      "coordinates": [
+        44.5462,
+        38.6287
+      ],
+      "geojson": {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            44.5462,
+            38.6287
+          ]
+        },
+        "properties": {
+          "mag": "1.8",
+          "place": "TURKIYE-IRAN SINIR BOLGESI",
+          "time": "2026.12.27 06:02:35"
+        }
+      },
+      "location_properties": "",
+      "date_day": "2026.12.27",
+      "date_hour": "06:02:35",
+      "timestamp": false,
+      "location_tz": "",
+      "city": ""
     },
     {
       "title": "EMIROGLU-PAZARCIK (KAHRAMANMARAS)",
@@ -16741,1266 +18001,6 @@
       "timestamp": false,
       "location_tz": "",
       "city": "ADANA"
-    },
-    {
-      "title": "YOLUSTU-(ELAZIG)",
-      "type": "�lksel",
-      "date": "2026.12.22 21:15:44",
-      "lat": 38.625,
-      "lng": 39.6978,
-      "md": "-.-",
-      "ml": "2.0",
-      "mw": "-.-",
-      "depth": "1.1",
-      "coordinates": [
-        39.6978,
-        38.625
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            39.6978,
-            38.625
-          ]
-        },
-        "properties": {
-          "mag": "2.0",
-          "place": "YOLUSTU-(ELAZIG)",
-          "time": "2026.12.22 21:15:44"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "21:15:44",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ELAZIG"
-    },
-    {
-      "title": "GULPINAR-AYVACIK (CANAKKALE)",
-      "type": "�lksel",
-      "date": "2026.12.22 19:50:48",
-      "lat": 39.533,
-      "lng": 26.0665,
-      "md": "-.-",
-      "ml": "1.4",
-      "mw": "-.-",
-      "depth": "10.1",
-      "coordinates": [
-        26.0665,
-        39.533
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            26.0665,
-            39.533
-          ]
-        },
-        "properties": {
-          "mag": "1.4",
-          "place": "GULPINAR-AYVACIK (CANAKKALE)",
-          "time": "2026.12.22 19:50:48"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "19:50:48",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "CANAKKALE"
-    },
-    {
-      "title": "ATMA-ILIC (ERZINCAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 19:45:46",
-      "lat": 39.5205,
-      "lng": 38.6048,
-      "md": "-.-",
-      "ml": "2.9",
-      "mw": "-.-",
-      "depth": "7.0",
-      "coordinates": [
-        38.6048,
-        39.5205
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            38.6048,
-            39.5205
-          ]
-        },
-        "properties": {
-          "mag": "2.9",
-          "place": "ATMA-ILIC (ERZINCAN)",
-          "time": "2026.12.22 19:45:46"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "19:45:46",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ERZINCAN"
-    },
-    {
-      "title": "YEDISU (BINGOL)",
-      "type": "�lksel",
-      "date": "2026.12.22 19:01:23",
-      "lat": 39.4503,
-      "lng": 40.5618,
-      "md": "-.-",
-      "ml": "1.6",
-      "mw": "-.-",
-      "depth": "5.4",
-      "coordinates": [
-        40.5618,
-        39.4503
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            40.5618,
-            39.4503
-          ]
-        },
-        "properties": {
-          "mag": "1.6",
-          "place": "YEDISU (BINGOL)",
-          "time": "2026.12.22 19:01:23"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "19:01:23",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BINGOL"
-    },
-    {
-      "title": "YUKARIYANIKTAS-CALDIRAN (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 18:39:35",
-      "lat": 39.2848,
-      "lng": 43.8518,
-      "md": "-.-",
-      "ml": "1.6",
-      "mw": "-.-",
-      "depth": "8.6",
-      "coordinates": [
-        43.8518,
-        39.2848
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.8518,
-            39.2848
-          ]
-        },
-        "properties": {
-          "mag": "1.6",
-          "place": "YUKARIYANIKTAS-CALDIRAN (VAN)",
-          "time": "2026.12.22 18:39:35"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "18:39:35",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "KARAHAN-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 18:30:41",
-      "lat": 38.939,
-      "lng": 43.6713,
-      "md": "-.-",
-      "ml": "1.2",
-      "mw": "-.-",
-      "depth": "2.0",
-      "coordinates": [
-        43.6713,
-        38.939
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.6713,
-            38.939
-          ]
-        },
-        "properties": {
-          "mag": "1.2",
-          "place": "KARAHAN-MURADIYE (VAN)",
-          "time": "2026.12.22 18:30:41"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "18:30:41",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "KIZILCAPINAR-GERMENCIK (AYDIN)",
-      "type": "�lksel",
-      "date": "2026.12.22 18:25:05",
-      "lat": 37.867,
-      "lng": 27.5502,
-      "md": "-.-",
-      "ml": "2.0",
-      "mw": "-.-",
-      "depth": "17.0",
-      "coordinates": [
-        27.5502,
-        37.867
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.5502,
-            37.867
-          ]
-        },
-        "properties": {
-          "mag": "2.0",
-          "place": "KIZILCAPINAR-GERMENCIK (AYDIN)",
-          "time": "2026.12.22 18:25:05"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "18:25:05",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "AYDIN"
-    },
-    {
-      "title": "GOKCESU-MENGEN (BOLU)",
-      "type": "�lksel",
-      "date": "2026.12.22 18:14:08",
-      "lat": 40.9017,
-      "lng": 31.9472,
-      "md": "-.-",
-      "ml": "1.7",
-      "mw": "-.-",
-      "depth": "9.1",
-      "coordinates": [
-        31.9472,
-        40.9017
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            31.9472,
-            40.9017
-          ]
-        },
-        "properties": {
-          "mag": "1.7",
-          "place": "GOKCESU-MENGEN (BOLU)",
-          "time": "2026.12.22 18:14:08"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "18:14:08",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BOLU"
-    },
-    {
-      "title": "AKDENIZ",
-      "type": "�lksel",
-      "date": "2026.12.22 17:19:04",
-      "lat": 35.8352,
-      "lng": 35.842,
-      "md": "-.-",
-      "ml": "1.8",
-      "mw": "-.-",
-      "depth": "4.5",
-      "coordinates": [
-        35.842,
-        35.8352
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            35.842,
-            35.8352
-          ]
-        },
-        "properties": {
-          "mag": "1.8",
-          "place": "AKDENIZ",
-          "time": "2026.12.22 17:19:04"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "17:19:04",
-      "timestamp": false,
-      "location_tz": "",
-      "city": ""
-    },
-    {
-      "title": "KOCASABAN-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 16:54:08",
-      "lat": 38.9132,
-      "lng": 43.7093,
-      "md": "-.-",
-      "ml": "3.1",
-      "mw": "3.3",
-      "depth": "5.0",
-      "coordinates": [
-        43.7093,
-        38.9132
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.7093,
-            38.9132
-          ]
-        },
-        "properties": {
-          "mag": "3.1",
-          "place": "KOCASABAN-MURADIYE (VAN)",
-          "time": "2026.12.22 16:54:08"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "16:54:08",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "TOPUZARPA-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 16:17:51",
-      "lat": 38.8882,
-      "lng": 43.7038,
-      "md": "-.-",
-      "ml": "3.2",
-      "mw": "3.4",
-      "depth": "8.5",
-      "coordinates": [
-        43.7038,
-        38.8882
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.7038,
-            38.8882
-          ]
-        },
-        "properties": {
-          "mag": "3.2",
-          "place": "TOPUZARPA-MURADIYE (VAN)",
-          "time": "2026.12.22 16:17:51"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "16:17:51",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "BALAKLI-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 16:12:03",
-      "lat": 38.9602,
-      "lng": 43.736,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "19.0",
-      "coordinates": [
-        43.736,
-        38.9602
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.736,
-            38.9602
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "BALAKLI-MURADIYE (VAN)",
-          "time": "2026.12.22 16:12:03"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "16:12:03",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "YENIKOY-BIGADIC (BALIKESIR)",
-      "type": "�lksel",
-      "date": "2026.12.22 16:11:24",
-      "lat": 39.5023,
-      "lng": 28.1247,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "8.9",
-      "coordinates": [
-        28.1247,
-        39.5023
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.1247,
-            39.5023
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "YENIKOY-BIGADIC (BALIKESIR)",
-          "time": "2026.12.22 16:11:24"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "16:11:24",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BALIKESIR"
-    },
-    {
-      "title": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.22 16:05:41",
-      "lat": 40.6697,
-      "lng": 27.3865,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "8.3",
-      "coordinates": [
-        27.3865,
-        40.6697
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.3865,
-            40.6697
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-          "time": "2026.12.22 16:05:41"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "16:05:41",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MARMARA DENIZI"
-    },
-    {
-      "title": "KOSK KOYU-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 15:56:31",
-      "lat": 38.9407,
-      "lng": 43.7358,
-      "md": "-.-",
-      "ml": "2.3",
-      "mw": "-.-",
-      "depth": "11.4",
-      "coordinates": [
-        43.7358,
-        38.9407
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.7358,
-            38.9407
-          ]
-        },
-        "properties": {
-          "mag": "2.3",
-          "place": "KOSK KOYU-MURADIYE (VAN)",
-          "time": "2026.12.22 15:56:31"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "15:56:31",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "CAYBASI-TOSYA (KASTAMONU)",
-      "type": "�lksel",
-      "date": "2026.12.22 15:24:54",
-      "lat": 41.1093,
-      "lng": 34.205,
-      "md": "-.-",
-      "ml": "2.4",
-      "mw": "-.-",
-      "depth": "3.8",
-      "coordinates": [
-        34.205,
-        41.1093
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            34.205,
-            41.1093
-          ]
-        },
-        "properties": {
-          "mag": "2.4",
-          "place": "CAYBASI-TOSYA (KASTAMONU)",
-          "time": "2026.12.22 15:24:54"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "15:24:54",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "KASTAMONU"
-    },
-    {
-      "title": "KOSK KOYU-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 14:21:09",
-      "lat": 38.9287,
-      "lng": 43.704,
-      "md": "-.-",
-      "ml": "2.5",
-      "mw": "-.-",
-      "depth": "9.1",
-      "coordinates": [
-        43.704,
-        38.9287
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.704,
-            38.9287
-          ]
-        },
-        "properties": {
-          "mag": "2.5",
-          "place": "KOSK KOYU-MURADIYE (VAN)",
-          "time": "2026.12.22 14:21:09"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "14:21:09",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "YEMISLI-SIMAV (KUTAHYA)",
-      "type": "�lksel",
-      "date": "2026.12.22 14:13:23",
-      "lat": 39.257,
-      "lng": 28.9822,
-      "md": "-.-",
-      "ml": "1.2",
-      "mw": "-.-",
-      "depth": "15.5",
-      "coordinates": [
-        28.9822,
-        39.257
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.9822,
-            39.257
-          ]
-        },
-        "properties": {
-          "mag": "1.2",
-          "place": "YEMISLI-SIMAV (KUTAHYA)",
-          "time": "2026.12.22 14:13:23"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "14:13:23",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "KUTAHYA"
-    },
-    {
-      "title": "YAKAOREN-(ISPARTA)",
-      "type": "�lksel",
-      "date": "2026.12.22 13:23:03",
-      "lat": 37.7765,
-      "lng": 30.4723,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "8.7",
-      "coordinates": [
-        30.4723,
-        37.7765
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            30.4723,
-            37.7765
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "YAKAOREN-(ISPARTA)",
-          "time": "2026.12.22 13:23:03"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "13:23:03",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ISPARTA"
-    },
-    {
-      "title": "CAMURLU-(MALATYA)",
-      "type": "�lksel",
-      "date": "2026.12.22 12:45:49",
-      "lat": 38.3353,
-      "lng": 38.3843,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "10.0",
-      "coordinates": [
-        38.3843,
-        38.3353
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            38.3843,
-            38.3353
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "CAMURLU-(MALATYA)",
-          "time": "2026.12.22 12:45:49"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "12:45:49",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MALATYA"
-    },
-    {
-      "title": "KUSADASI KORFEZI (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.22 12:06:41",
-      "lat": 37.9465,
-      "lng": 27.047,
-      "md": "-.-",
-      "ml": "1.9",
-      "mw": "-.-",
-      "depth": "10.4",
-      "coordinates": [
-        27.047,
-        37.9465
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.047,
-            37.9465
-          ]
-        },
-        "properties": {
-          "mag": "1.9",
-          "place": "KUSADASI KORFEZI (EGE DENIZI)",
-          "time": "2026.12.22 12:06:41"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "12:06:41",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "SINANDEDE-SINDIRGI (BALIKESIR)",
-      "type": "�lksel",
-      "date": "2026.12.22 12:06:19",
-      "lat": 39.1727,
-      "lng": 28.1378,
-      "md": "-.-",
-      "ml": "1.7",
-      "mw": "-.-",
-      "depth": "5.3",
-      "coordinates": [
-        28.1378,
-        39.1727
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.1378,
-            39.1727
-          ]
-        },
-        "properties": {
-          "mag": "1.7",
-          "place": "SINANDEDE-SINDIRGI (BALIKESIR)",
-          "time": "2026.12.22 12:06:19"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "12:06:19",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BALIKESIR"
-    },
-    {
-      "title": "YALINDUZ-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 11:58:17",
-      "lat": 38.9493,
-      "lng": 43.7343,
-      "md": "-.-",
-      "ml": "3.3",
-      "mw": "-.-",
-      "depth": "8.1",
-      "coordinates": [
-        43.7343,
-        38.9493
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.7343,
-            38.9493
-          ]
-        },
-        "properties": {
-          "mag": "3.3",
-          "place": "YALINDUZ-MURADIYE (VAN)",
-          "time": "2026.12.22 11:58:17"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "11:58:17",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "SAGLAMTAS-(VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 10:28:08",
-      "lat": 38.8807,
-      "lng": 43.5863,
-      "md": "-.-",
-      "ml": "2.8",
-      "mw": "-.-",
-      "depth": "12.5",
-      "coordinates": [
-        43.5863,
-        38.8807
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.5863,
-            38.8807
-          ]
-        },
-        "properties": {
-          "mag": "2.8",
-          "place": "SAGLAMTAS-(VAN)",
-          "time": "2026.12.22 10:28:08"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "10:28:08",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "SINANDEDE-SINDIRGI (BALIKESIR)",
-      "type": "�lksel",
-      "date": "2026.12.22 09:38:54",
-      "lat": 39.1362,
-      "lng": 28.1332,
-      "md": "-.-",
-      "ml": "1.7",
-      "mw": "-.-",
-      "depth": "14.5",
-      "coordinates": [
-        28.1332,
-        39.1362
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.1332,
-            39.1362
-          ]
-        },
-        "properties": {
-          "mag": "1.7",
-          "place": "SINANDEDE-SINDIRGI (BALIKESIR)",
-          "time": "2026.12.22 09:38:54"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "09:38:54",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BALIKESIR"
-    },
-    {
-      "title": "BADEMLI ACIKLARI-CANAKKALE (EGE DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.22 09:33:19",
-      "lat": 39.427,
-      "lng": 25.9308,
-      "md": "-.-",
-      "ml": "1.8",
-      "mw": "-.-",
-      "depth": "5.0",
-      "coordinates": [
-        25.9308,
-        39.427
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            25.9308,
-            39.427
-          ]
-        },
-        "properties": {
-          "mag": "1.8",
-          "place": "BADEMLI ACIKLARI-CANAKKALE (EGE DENIZI)",
-          "time": "2026.12.22 09:33:19"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "09:33:19",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "EGE DENIZI"
-    },
-    {
-      "title": "KERTIL-SINDIRGI (BALIKESIR)",
-      "type": "�lksel",
-      "date": "2026.12.22 08:41:50",
-      "lat": 39.2115,
-      "lng": 28.102,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "19.7",
-      "coordinates": [
-        28.102,
-        39.2115
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            28.102,
-            39.2115
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "KERTIL-SINDIRGI (BALIKESIR)",
-          "time": "2026.12.22 08:41:50"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "08:41:50",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "BALIKESIR"
-    },
-    {
-      "title": "CENGELLI-SARKOY (TEKIRDAG)",
-      "type": "�lksel",
-      "date": "2026.12.22 08:27:55",
-      "lat": 40.6733,
-      "lng": 27.1448,
-      "md": "-.-",
-      "ml": "0.7",
-      "mw": "-.-",
-      "depth": "15.1",
-      "coordinates": [
-        27.1448,
-        40.6733
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.1448,
-            40.6733
-          ]
-        },
-        "properties": {
-          "mag": "0.7",
-          "place": "CENGELLI-SARKOY (TEKIRDAG)",
-          "time": "2026.12.22 08:27:55"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "08:27:55",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "TEKIRDAG"
-    },
-    {
-      "title": "KOSK KOYU-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 07:54:19",
-      "lat": 38.927,
-      "lng": 43.7188,
-      "md": "-.-",
-      "ml": "2.6",
-      "mw": "-.-",
-      "depth": "5.5",
-      "coordinates": [
-        43.7188,
-        38.927
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.7188,
-            38.927
-          ]
-        },
-        "properties": {
-          "mag": "2.6",
-          "place": "KOSK KOYU-MURADIYE (VAN)",
-          "time": "2026.12.22 07:54:19"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "07:54:19",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "AKDENIZ",
-      "type": "�lksel",
-      "date": "2026.12.22 07:49:46",
-      "lat": 35.8902,
-      "lng": 31.7683,
-      "md": "-.-",
-      "ml": "1.9",
-      "mw": "-.-",
-      "depth": "28.4",
-      "coordinates": [
-        31.7683,
-        35.8902
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            31.7683,
-            35.8902
-          ]
-        },
-        "properties": {
-          "mag": "1.9",
-          "place": "AKDENIZ",
-          "time": "2026.12.22 07:49:46"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "07:49:46",
-      "timestamp": false,
-      "location_tz": "",
-      "city": ""
-    },
-    {
-      "title": "ACIKYOL-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 07:18:13",
-      "lat": 38.9673,
-      "lng": 43.701,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "8.9",
-      "coordinates": [
-        43.701,
-        38.9673
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.701,
-            38.9673
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "ACIKYOL-MURADIYE (VAN)",
-          "time": "2026.12.22 07:18:13"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "07:18:13",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
-    },
-    {
-      "title": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-      "type": "�lksel",
-      "date": "2026.12.22 07:06:03",
-      "lat": 40.7787,
-      "lng": 27.4877,
-      "md": "-.-",
-      "ml": "1.7",
-      "mw": "-.-",
-      "depth": "14.1",
-      "coordinates": [
-        27.4877,
-        40.7787
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            27.4877,
-            40.7787
-          ]
-        },
-        "properties": {
-          "mag": "1.7",
-          "place": "YENIKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-          "time": "2026.12.22 07:06:03"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "07:06:03",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "MARMARA DENIZI"
-    },
-    {
-      "title": "KARAKOSE-SINCIK (ADIYAMAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 06:41:53",
-      "lat": 38.103,
-      "lng": 38.4595,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "16.7",
-      "coordinates": [
-        38.4595,
-        38.103
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            38.4595,
-            38.103
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "KARAKOSE-SINCIK (ADIYAMAN)",
-          "time": "2026.12.22 06:41:53"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "06:41:53",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ADIYAMAN"
-    },
-    {
-      "title": "AKSU-SINCIK (ADIYAMAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 06:23:38",
-      "lat": 38.1122,
-      "lng": 38.4625,
-      "md": "-.-",
-      "ml": "2.2",
-      "mw": "-.-",
-      "depth": "2.0",
-      "coordinates": [
-        38.4625,
-        38.1122
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            38.4625,
-            38.1122
-          ]
-        },
-        "properties": {
-          "mag": "2.2",
-          "place": "AKSU-SINCIK (ADIYAMAN)",
-          "time": "2026.12.22 06:23:38"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "06:23:38",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "ADIYAMAN"
-    },
-    {
-      "title": "KEMERKOPRU-MURADIYE (VAN)",
-      "type": "�lksel",
-      "date": "2026.12.22 06:18:32",
-      "lat": 39.027,
-      "lng": 43.7178,
-      "md": "-.-",
-      "ml": "1.3",
-      "mw": "-.-",
-      "depth": "19.9",
-      "coordinates": [
-        43.7178,
-        39.027
-      ],
-      "geojson": {
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            43.7178,
-            39.027
-          ]
-        },
-        "properties": {
-          "mag": "1.3",
-          "place": "KEMERKOPRU-MURADIYE (VAN)",
-          "time": "2026.12.22 06:18:32"
-        }
-      },
-      "location_properties": "",
-      "date_day": "2026.12.22",
-      "date_hour": "06:18:32",
-      "timestamp": false,
-      "location_tz": "",
-      "city": "VAN"
     }
   ]
 }
